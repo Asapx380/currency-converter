@@ -174,7 +174,7 @@ A suíte cobre formatação de valores, conversão, cache de taxas e o catálogo
 Desenvolvido por [Wesley Luther](https://github.com/Asapx380).
 
 - GitHub: [@Asapx380](https://github.com/Asapx380)
-- LinkedIn: [wesley-luther](https://linkedin.com/in/wesley-luther)
+- LinkedIn: [wesley-luther](https://www.linkedin.com/in/wesley-luther-dev/)
 
 ## Rotina de manutenção
 
